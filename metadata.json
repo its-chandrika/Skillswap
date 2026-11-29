@@ -1,0 +1,8 @@
+{
+  "name": "SkillSwap",
+  "description": "SkillSwap – Share What You Know, Learn What You Love. A student-to-student peer skill exchange demonstration platform built with HTML5, CSS3, and Vanilla JavaScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
